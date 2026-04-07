@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ejercicio 2</title>
+</head>
+<body>
+    <p id="mensaje"></p>
+    
+    <script>
+        let msg = document.getElementById('mensaje');
+        let tiempo = new Date();
+        let hora = tiempo.getHours();
+        let minus = tiempo.getMinus();
+
+        if (minus < 10) {
+            minus = ("0" + minus);
+        }
+
+        if (hora < 12) {
+            msg.textContent = ('Buenos dias, son las: ' + hora +":"+ minus);
+        }else if(hora < 20) {
+            msg.textContent = ('Buenas tardes, son las: ' + hora+":"+ minus);
+        } else{
+            msg.textContent = ('Buenas noches, son las: '+ hora+":"+ minus);
+        }
+    </script>
+</body>
+</html>
